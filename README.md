@@ -4,11 +4,13 @@ An interactive celebration website built with Next.js, React, TypeScript, Tailwi
 It includes a live birthday countdown, a 27-card flip reveal, a film-strip photo gallery, a video archive and a digital letter. 
 The demo uses placeholder content and is designed to be customised for birthdays, anniversaries, weddings, quinceañeras and other occasions.
 
-[Intro screen] (./docs/screenshots/intro.png)
-![Card reveal] (./docs/screenshots/cards.png)
-![Video Memories] (./docs/screenshots/memories.png)
-![Photo gallery] (./docs/screenshots/gallery.png)
-![Letter] (./docs/screenshots/letter.png)
+## Screenshots
+
+![Intro screen](docs/screenshots/intro.png)
+![Card reveal](docs/screenshots/cards.png)
+![Video Memories](docs/screenshots/memories.png)
+![Photo gallery](docs/screenshots/gallery.png)
+![Letter](docs/screenshots/letter.png)
 
 
 ## Live Demo
