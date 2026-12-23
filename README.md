@@ -18,18 +18,17 @@ The demo uses placeholder content and is designed to be customised for birthdays
 - Countdown: https://interactive-celebration-experience.vercel.app/countdown
 - Birthday experience: https://interactive-celebration-experience.vercel.app/happy-birthday-taylor
 
-### Key Features
+## Features
 
-- **Interactive Countdown Microsite:** A separate pastel-themed birthday countdown experience with a live timer, animated decorations and interactive surprise reveal.
-- **Countdown Preview Modes:** Dedicated preview routes to demonstrate both the pre-birthday countdown and post-countdown celebration states.
-- **Animated Introduction:** An immersive opening screen with an interactive entry experience.
-- **Cinematic Reveal:** Animated transitions and typography introducing the celebration.
-- **Interactive Memory Cards:** 27 individual cards with flip interactions and progress tracking.
-- **Animated Photo Gallery:** A vertically scrolling film-strip-inspired gallery with hover interactions.
-- **Video Memory Archive:** A curated collection of video moments with accompanying captions.
-- **Personalised Letter:** A dedicated closing section to complete the experience.
-- **Responsive Design:** Layouts and interactions adapted for desktop and mobile screens.
-- **Motion Design:** Smooth animations and transitions powered by Framer Motion.
+- **Countdown page:** A pastel-themed birthday countdown with a live timer, animated decorations and a surprise reveal when the countdown ends.
+- **Preview modes:** Preview routes for the before-birthday and after-birthday states.
+- **Intro screen:** An animated opening screen with an interactive entry.
+- **Memory cards:** 27 flip cards with progress tracking.
+- **Photo gallery:** A vertically scrolling film-strip layout with hover interactions.
+- **Video archive:** A collection of video clips with captions.
+- **Letter:** A closing section with an interactive digital letter.
+- **Responsive layout:** Adapted for desktop and mobile screens.
+- **Animations:** Page transitions and interactions built with Framer Motion.
 
 ## Tech Stack
 
@@ -48,10 +47,10 @@ The project includes two distinct interactive experiences:
 
 | Route | Experience | Description |
 |---|---|---|
-| `/countdown` | The Countdown Club | A playful birthday countdown with a live timer and automatic birthday reveal. |
-| `/countdown?preview=before` | Countdown Preview | Preview the experience before the birthday. |
-| `/countdown?preview=after` | Birthday Preview | Preview the celebration screen after the countdown ends. |
-| `/happy-birthday-taylor` | Interactive Birthday Experience | A cinematic birthday microsite featuring interactive cards, a film-strip gallery, video memories and a personalised letter. |
+| `/countdown` |  Birthday countdown with a live timer and automatic reveal |
+| `/countdown?preview=before` | Preview of the countdown before the birthday. |
+| `/countdown?preview=after` | Preview of the celebration screen after the countdown. |
+| `/happy-birthday-taylor` | Interactive page with flip cards, film-strip gallery, video archive and letter |
 
 ## How to Customise
 
@@ -96,52 +95,21 @@ interactive-celebration/
 
 *The structure above highlights the main application areas; individual files may vary.*
 
-## Getting Started
-
-### Prerequisites
-
-- Node.js 20 or later
-- npm
-
-### Installation
-
-Clone the repository:
+**Prerequisites:** Node.js 20 or later, and npm.
 
 ```bash
 git clone https://github.com/saloo29/interactive-celebration-experience.git
-```
-
-Navigate into the project:
-
-```bash
 cd interactive-celebration-experience
-```
-
-Install dependencies:
-
-```bash
 npm install
-```
-
-Start the development server:
-
-```bash
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+Open http://localhost:3000 in your browser.
 
-### Production Build
-
-To create a production build:
+To build and run in production:
 
 ```bash
 npm run build
-```
-
-To run the production application locally:
-
-```bash
 npm run start
 ```
 
@@ -163,8 +131,3 @@ A dark burgundy and near-black palette with warm ivory text and burnt-orange acc
 ## Project Status
 
 Portfolio project.
-- Integrating image and video assets into a multimedia web experience.
-
-## Project Status
-
-Portfolio project — actively maintained and refined.
