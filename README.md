@@ -10,6 +10,8 @@ The experience takes visitors through a series of thoughtfully designed sections
 
 ### Key Features
 
+- **Interactive Countdown Microsite:** A separate pastel-themed birthday countdown experience with a live timer, animated decorations and interactive surprise reveal.
+- **Countdown Preview Modes:** Dedicated preview routes to demonstrate both the pre-birthday countdown and post-countdown celebration states.
 - **Animated Introduction:** An immersive opening screen with an interactive entry experience.
 - **Cinematic Reveal:** Animated transitions and typography introducing the celebration.
 - **Interactive Memory Cards:** 27 individual cards with flip interactions and progress tracking.
@@ -29,17 +31,38 @@ The experience takes visitors through a series of thoughtfully designed sections
 | Tailwind CSS | Responsive styling and UI design |
 | Framer Motion | Animations and interactive transitions |
 
+## Live Demo
+
+**Explore the deployed experience:** [Interactive Celebration Experience](https://interactive-celebration-experience.vercel.app/happy-birthday-taylor)
+
+### Application Routes
+
+The project includes two distinct interactive experiences:
+
+| Route | Experience | Description |
+|---|---|---|
+| `/countdown` | The Countdown Club | A playful birthday countdown with a live timer and automatic birthday reveal. |
+| `/countdown?preview=before` | Countdown Preview | Preview the experience before the birthday. |
+| `/countdown?preview=after` | Birthday Preview | Preview the celebration screen after the countdown ends. |
+| `/happy-birthday-taylor` | Interactive Birthday Experience | A cinematic birthday microsite featuring interactive cards, a film-strip gallery, video memories and a personalised letter. |
+
 ## Project Structure
 
 ```text
 interactive-celebration/
 ├── app/
-│   ├── layout.tsx
-│   └── page.tsx
+│   ├── countdown/
+│   │   └── page.tsx
+│   ├── happy-birthday-taylor/
+│   │   └── page.tsx
 ├── components/
+|   |── BirthdayArchive.tsx
+|   ├── CountdownPage.tsx
 │   ├── BirthdayIntro.tsx
 │   ├── BirthdayReasons.tsx
 │   ├── OurLittleWorld.tsx
+|   |── CursorEffect.tsx
+|   |── IntroScreen.tsx
 │   └── BirthdayLetter.tsx
 ├── data/
 │   └── birthday.ts
@@ -114,6 +137,9 @@ The interface is designed to adapt across desktop and mobile viewports, with adj
 
 ## What This Project Demonstrates
 
+- Implementing date-based countdown logic and conditional rendering.
+- Creating URL-driven preview states without changing the actual countdown behaviour.
+- Building multiple distinct experiences within a single Next application.
 - Building reusable, component-based interfaces with React.
 - Creating interactive experiences using React state.
 - Implementing animation sequences and transitions with Framer Motion.

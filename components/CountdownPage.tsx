@@ -29,9 +29,12 @@ const decorations = [
 ];
 
 export default function CountdownPage() {
+  type PreviewMode = "live" | "before" | "after";
+
   const [remaining, setRemaining] = useState<number | null>(null);
   const [messageIndex, setMessageIndex] = useState(0);
   const [showSurprise, setShowSurprise] = useState(false);
+  const [previewMode, setPreviewMode] = useState<PreviewMode>("live");
 
   useEffect(() => {
     const updateCountdown = () => {
@@ -45,24 +48,46 @@ export default function CountdownPage() {
     return () => clearInterval(interval);
   }, []);
 
-  const days = remaining === null
-    ? "--"
-    : Math.floor(remaining / (1000 * 60 * 60 * 24));
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const preview = params.get("preview");
 
-  const hours = remaining === null
-    ? "--"
-    : Math.floor((remaining / (1000 * 60 * 60)) % 24);
+    if (preview === "before" || preview === "after") {
+      setPreviewMode(preview);
+    }
+  }, []);
 
-  const minutes = remaining === null
-    ? "--"
-    : Math.floor((remaining / (1000 * 60)) % 60);
+  const previewRemaining =
+  (((12 * 24 + 8) * 60 + 34) * 60 + 56) * 1000;
 
-  const seconds = remaining === null
-    ? "--"
-    : Math.floor((remaining / 1000) % 60);
+  const displayRemaining =
+    previewMode === "before" ? previewRemaining : remaining;
 
-  const birthdayArrived = remaining === 0;
+  const days =
+    displayRemaining === null
+      ? "--"
+      : Math.floor(displayRemaining / (1000 * 60 * 60 * 24));
 
+  const hours =
+    displayRemaining === null
+      ? "--"
+      : Math.floor((displayRemaining / (1000 * 60 * 60)) % 24);
+
+  const minutes =
+    displayRemaining === null
+      ? "--"
+      : Math.floor((displayRemaining / (1000 * 60)) % 60);
+
+  const seconds =
+    displayRemaining === null
+      ? "--"
+      : Math.floor((displayRemaining / 1000) % 60);
+
+  const birthdayArrived =
+    previewMode === "after" ||
+    (previewMode === "live" && remaining === 0);
+
+  
   const timeBlocks = [
     { value: days, label: "DAYS" },
     { value: String(hours).padStart(2, "0"), label: "HOURS" },
