@@ -1,12 +1,20 @@
 # Interactive Celebration Experience
 
-A cinematic, interactive microsite designed to turn a personal celebration into an immersive digital experience.
+An interactive celebration website built with Next.js, React, TypeScript, Tailwind CSS and Framer Motion. 
+It includes a live birthday countdown, a 27-card flip reveal, a film-strip photo gallery, a video archive and a digital letter. 
+The demo uses placeholder content and is designed to be customised for birthdays, anniversaries, weddings, quinceañeras and other occasions.
 
-Built with **Next.js, React, TypeScript, Tailwind CSS and Framer Motion**, this project explores expressive frontend design through animated transitions, interactive content, motion-driven galleries and responsive layouts.
+[Intro screen] (./docs/screenshots/intro.png)
+![Card reveal] (./docs/screenshots/cards.png)
+![Video Memories] (./docs/screenshots/memories.png)
+![Photo gallery] (./docs/screenshots/gallery.png)
+![Letter] (./docs/screenshots/letter.png)
 
-## Overview
 
-The experience takes visitors through a series of thoughtfully designed sections, combining visual storytelling with interactive elements.
+## Live Demo
+
+- Countdown: https://interactive-celebration-experience.vercel.app/countdown
+- Birthday experience: https://interactive-celebration-experience.vercel.app/happy-birthday-taylor
 
 ### Key Features
 
@@ -31,11 +39,8 @@ The experience takes visitors through a series of thoughtfully designed sections
 | Tailwind CSS | Responsive styling and UI design |
 | Framer Motion | Animations and interactive transitions |
 
-## Live Demo
 
-**Explore the deployed experience:** [Interactive Celebration Experience](https://interactive-celebration-experience.vercel.app/happy-birthday-taylor)
-
-### Application Routes
+### Routes
 
 The project includes two distinct interactive experiences:
 
@@ -45,6 +50,19 @@ The project includes two distinct interactive experiences:
 | `/countdown?preview=before` | Countdown Preview | Preview the experience before the birthday. |
 | `/countdown?preview=after` | Birthday Preview | Preview the celebration screen after the countdown ends. |
 | `/happy-birthday-taylor` | Interactive Birthday Experience | A cinematic birthday microsite featuring interactive cards, a film-strip gallery, video memories and a personalised letter. |
+
+## How to Customise
+
+1. **Text and content:** Open `data/birthday.ts` and change the name, date, card messages and letter text.
+2. **Photos and videos:** Replace the files in `public/images/gallery` and `public/videos` with your own.
+3. **Colours:** Edit the theme colours in `tailwind.config.ts`.
+4. **Page URL:** Rename the `app/happy-birthday-taylor` folder to change the route.
+5. **Preview:** Run `npm run dev` and open http://localhost:3000 to see your changes.
+
+## Other Occasions
+
+The same structure works for anniversaries, weddings, quinceañeras, graduations and other celebrations. 
+Sections can be added, removed or reordered, and the colours, animations and content changed to fit the event. Custom versions are available through my Upwork profile.
 
 ## Project Structure
 
@@ -88,7 +106,7 @@ interactive-celebration/
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/saloo29/interactive-celebration-experience.git
 ```
 
 Navigate into the project:
@@ -125,32 +143,26 @@ To run the production application locally:
 npm run start
 ```
 
-##  Design Approach
+## Design
 
-The visual direction combines a deep burgundy and near-black palette with warm ivory typography and burnt-orange accents.
-
-The experience uses cinematic imagery, editorial typography, layered compositions and subtle motion to create an immersive visual narrative.
-
-## Responsive Experience
-
-The interface is designed to adapt across desktop and mobile viewports, with adjustments to gallery layouts, typography, spacing and interactive elements.
+A dark burgundy and near-black palette with warm ivory text and burnt-orange accents. Layouts use editorial-style typography and layered sections, with gallery layouts, spacing and type sizes adjusted for mobile.
 
 ## What This Project Demonstrates
 
-- Implementing date-based countdown logic and conditional rendering.
-- Creating URL-driven preview states without changing the actual countdown behaviour.
-- Building multiple distinct experiences within a single Next application.
-- Building reusable, component-based interfaces with React.
-- Creating interactive experiences using React state.
-- Implementing animation sequences and transitions with Framer Motion.
-- Developing responsive layouts with Tailwind CSS.
-- Organising content separately from presentation logic.
+- Date-based countdown logic and conditional rendering.
+- URL-driven preview states that don't change the real countdown behaviour.
+- Multiple separate experiences inside one Next.js app.
+- Reusable React components and state-driven interactions.
+- Animation sequences and transitions with Framer Motion.
+- Responsive layouts with Tailwind CSS.
+- Content kept separate from presentation logic.
+- Integrating image and video assets into a web page.
+
+## Project Status
+
+Portfolio project.
 - Integrating image and video assets into a multimedia web experience.
 
 ## Project Status
 
 Portfolio project — actively maintained and refined.
-
----
-
-**Built with creativity and code.**
